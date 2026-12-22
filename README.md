@@ -58,4 +58,41 @@ Failed: 1
 ### Error Handling
 - Displays an error message if the number of students is invalid.
 - Asks the user to re-enter marks if they are below 0 or above 100.
-.
+
+
+## Section B: Object-Oriented Programming (OOP)
+
+### Employee Management System
+
+In this section, I created a simple Employee Management System using C++. The purpose of this task was to practice basic Object-Oriented Programming concepts.
+
+### Features
+
+- Stores employee ID, name, and monthly salary.
+- Uses private data members to keep employee information protected.
+- Uses getter functions to access employee details.
+- Allows salary updates through a separate function.
+- Checks salary values to prevent negative salaries.
+- Uses inheritance to create a Trainee class from the Employee class.
+- Adds training duration for trainees.
+- Displays employee and trainee details using an overridden function.
+
+### Concepts
+
+- Classes and Objects
+- Encapsulation
+- Constructors
+- Getters and Setters
+- Inheritance
+- Function Overriding
+- Virtual Functions
+- Access Specifiers
+
+### File
+
+`oop.cpp`
+
+While working on this task, I practiced how classes can share properties through inheritance and how functions can be overridden in a derived class. I also learned how to keep data private and access it through public member functions.
+
+This task helped me improve my understanding of basic OOP concepts in C++.
+
