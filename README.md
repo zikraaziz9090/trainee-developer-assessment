@@ -96,3 +96,38 @@ While working on this task, I practiced how classes can share properties through
 
 This task helped me improve my understanding of basic OOP concepts in C++.
 
+
+## Section C: Database Management (SQL / PostgreSQL)
+
+### Employee & Department Database
+
+In this section, I designed and created two related tables (`departments` and `employees`) to practice relational database concepts and SQL queries. I implemented and tested this task using **PostgreSQL**.
+
+### Features
+
+- Creates `departments` and `employees` tables with Primary Key and Foreign Key relationships.
+- Inserts sample records for three departments and five employees, including one empty department with no employees.
+- Displays all employee records.
+- Shows employee details along with their department names using `JOIN`.
+- Counts the number of employees in each department (including empty departments) using `LEFT JOIN` and `GROUP BY`.
+- Lists employees whose salary is above the overall average salary using a subquery.
+
+### Concepts
+
+- Primary Key & Foreign Key
+- `JOIN` and `LEFT JOIN`
+- Aggregate Functions (`COUNT`, `AVG`)
+- `GROUP BY`
+- Subqueries
+
+### File
+
+database.sql
+
+### Challenges & Solutions
+
+- **Auto-Increment Syntax Error:** While running the script in **PostgreSQL**, I initially used `AUTO_INCREMENT` for the primary key columns, which caused a syntax error because PostgreSQL does not support `AUTO_INCREMENT`. I fixed this by replacing `INT AUTO_INCREMENT` with `SERIAL` to automatically generate unique IDs.
+- **Table Already Exists Error:** When re-running the script during testing, I encountered a `relation already exists` error because the tables were already created in the database. To resolve this, I used `DROP TABLE IF EXISTS` before creating the tables again so the script could run cleanly.
+
+This task helped me understand how related tables work together, how to handle database re-runs, and how different SQL databases handle auto-incrementing keys.
+
