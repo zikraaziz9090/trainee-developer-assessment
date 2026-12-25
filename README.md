@@ -174,4 +174,4 @@ As I had no prior experience with PHP, I relied on ChatGPT to generate the PHP c
 
 With AI guidance, I worked on configuring the PHP environment, connecting PHP with PostgreSQL, resolving database connection errors, and testing the application's functionality.
 
-I am currently learning PHP through lectures and online learning resources. Although I am still at the beginner level and need more practice to develop applications independently, this task provided me with valuable practical exposure to PHP forms, database connectivity, validation, and CRUD operations. I intend to continue improving my PHP skills through further learning and practice.
+I am currently learning PHP through lectures and online learning resources. Although I am still at the beginner level and need more practice to develop applications independently, this task provided me with valuable practical exposure to PHP forms, database connectivity, validation, and CRUD operations. I intend to continue improving my PHP skills through further learning and regular practice.
