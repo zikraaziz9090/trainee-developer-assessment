@@ -1,5 +1,5 @@
 # Trainee Developer Assessment
-Technical assessment project including C++, OOP, MySQL and PHP
+Technical assessment project including C++, OOP, POSTGRESQL and PHP
 
 ## Section A: C++ Programming
 ### Student Marks Management System
