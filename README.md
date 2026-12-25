@@ -131,3 +131,47 @@ database.sql
 
 This task helped me understand how related tables work together, how to handle database re-runs, and how different SQL databases handle auto-incrementing keys.
 
+
+# Section D – Employee Management System
+
+## Project Description
+
+This project is a basic Employee Management System developed using PHP, PostgreSQL, HTML, and CSS. It provides a simple interface for managing employee records.
+
+## Features
+
+- Add new employee records.
+- Display employees with their department names.
+- Edit existing employee details.
+- Delete employees with confirmation.
+- Validate email formats and prevent negative salary values.
+- Manage employee records through CRUD operations.
+
+## Technologies Used
+
+- **PHP:** Handles application logic and database operations.
+- **PostgreSQL:** Stores employee and department records.
+- **HTML:** Provides the structure of forms and tables.
+- **CSS:** Improves the interface through fonts, alignment, colors, and button styling.
+
+## Project Files
+
+- `index.php` – Contains the employee interface and CRUD functionality.
+- `db.php` – Establishes the PostgreSQL database connection.
+- `style.css` – Provides styling for the user interface.
+
+## How to Run
+
+1. Install PHP and PostgreSQL.
+2. Create the database and execute the SQL script from Section C.
+3. Set the database password using an environment variable.
+4. Start the PHP development server.
+5. Open `http://localhost:8000/index.php` in a browser.
+
+## AI Assistance and Learning
+
+As I had no prior experience with PHP, I relied on ChatGPT to generate the PHP code and assist me with implementation, code modifications, and troubleshooting.
+
+With AI guidance, I worked on configuring the PHP environment, connecting PHP with PostgreSQL, resolving database connection errors, and testing the application's functionality.
+
+I am currently learning PHP through lectures and online learning resources. Although I am still at the beginner level and need more practice to develop applications independently, this task provided me with valuable practical exposure to PHP forms, database connectivity, validation, and CRUD operations. I intend to continue improving my PHP skills through further learning and practice.
