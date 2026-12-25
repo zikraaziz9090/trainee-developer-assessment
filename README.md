@@ -122,7 +122,7 @@ In this section, I designed and created two related tables (`departments` and `e
 
 ### File
 
-database.sql
+MY SQL.sql
 
 ### Challenges & Solutions
 
